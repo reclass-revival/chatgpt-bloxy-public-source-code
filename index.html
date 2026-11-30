@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#2878d0">
+    <meta name="description" content="Join BLOXY and discover new gaming experiences.">
+
+    <title>BLOXY - Join the Community</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">BLOXY</a>
+
+        <div class="nav-actions">
+            <button class="nav-button active" id="navLogin">
+                Log In
+            </button>
+
+            <button class="nav-button" id="navSignup">
+                Sign Up
+            </button>
+        </div>
+    </header>
+
+    <main class="main-container">
+
+        <section class="auth-card">
+
+            <div class="brand-section">
+                <h1 id="pageTitle">Welcome to BLOXY</h1>
+                <p id="pageSubtitle">
+                    Discover millions of experiences.
+                </p>
+            </div>
+
+            <!-- LOGIN FORM -->
+
+            <form id="loginForm" class="auth-form">
+
+                <div class="form-group">
+                    <label for="loginEmail">Email</label>
+
+                    <input
+                        type="email"
+                        id="loginEmail"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="primary-button">
+                    Log In
+                </button>
+
+                <p class="switch-text">
+                    Don't have an account?
+                    <button type="button" class="text-button"
+                        id="openSignup">
+                        Sign Up
+                    </button>
+                </p>
+
+            </form>
+
+            <!-- SIGN UP FORM -->
+
+            <form id="signupForm" class="auth-form hidden">
+
+                <div class="form-group">
+                    <label for="signupUsername">Username</label>
+
+                    <input
+                        type="text"
+                        id="signupUsername"
+                        placeholder="Choose a username"
+                        minlength="3"
+                        maxlength="20"
+                        pattern="[A-Za-z0-9_]+"
+                        autocomplete="username"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="signupEmail">Email</label>
+
+                    <input
+                        type="email"
+                        id="signupEmail"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="signupPassword">Password</label>
+
+                    <input
+                        type="password"
+                        id="signupPassword"
+                        placeholder="Create a password"
+                        minlength="8"
+                        autocomplete="new-password"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">
+                        Confirm Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        placeholder="Confirm your password"
+                        minlength="8"
+                        autocomplete="new-password"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="primary-button">
+                    Create Account
+                </button>
+
+                <p class="switch-text">
+                    Already have an account?
+                    <button type="button" class="text-button"
+                        id="openLogin">
+                        Log In
+                    </button>
+                </p>
+
+            </form>
+
+            <div id="message" class="message" role="status"
+                aria-live="polite"></div>
+
+            <div class="card-footer">
+                By continuing, you agree to BLOXY's
+                <a href="#" id="termsLink">Terms of Service</a>.
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 BLOXY. All rights reserved.</p>
+        <p>Independent gaming platform.</p>
+    </footer>
+
+</body>
+</html>
